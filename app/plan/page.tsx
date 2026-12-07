@@ -61,6 +61,12 @@ export default function PlanPage() {
           <Button href={PROSPECTUS_URL}>Read the prospectus (PDF)</Button>
           <Button href="mailto:hello@publicai.co">Contact us</Button>
         </div>
+        <p className="pai-body mt-4 max-w-2xl text-[var(--pai-gray-500)]">
+          This page, the deck, the prospectus, and the package have not been
+          reviewed by counsel. Every figure is a mid-case planning estimate,
+          not a quote or an audited financial, and nothing here is an offer to
+          sell or a solicitation of an offer to buy securities.
+        </p>
         <nav aria-label="On this page" className="mt-6 max-w-2xl">
           <p className="pai-section">On this page</p>
           <ol className="pai-body mt-2 list-decimal space-y-1 pl-5">
