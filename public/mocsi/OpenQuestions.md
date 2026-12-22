@@ -1,5 +1,7 @@
 # MOCSI Open Questions
 
+*Public copy: the names of prospective investors and of one Maine college are left out.*
+
 Mutable — unlike DecisionLog.md and ConversationLog.md, this file is meant
 to be edited. New questions are appended at the end. When a question
 closes, its block is deleted from this file entirely; the answer and
@@ -27,18 +29,6 @@ right, "excess" may rarely occur, and the for-profit channel described in
 the one-pager may be describing a rare edge case rather than a real
 revenue line. Needs resolution before the for-profit channel is sized or
 relied on in any financial projection.
-
-## Q-20260824-01 — Which email threads are in scope to archive?
-**Raised:** 2026-08-24 (see ConversationLog.md)
-**Narrowed:** 2026-08-24 — the location half was settled by D-20260824-03
-(`~/mocsi/email/`, main checkout). Scope remains open.
-**Context:** Candidates are threads involving the known MOCSI
-participants (Matt Victor, Josh Tan, Kerem Durdag, Ben Polsky), a keyword
-search on MOCSI / Pine Tree Compute regardless of sender, or a broad
-search whose subjects and senders Fletcher reviews before anything is
-fetched in full or written. Nothing has been fetched or archived yet.
-Note that whatever the scope, the recipient test still excludes any
-effectively 1:1 thread within it.
 
 ## Q-20260825-01 — What legal entity holds which assets, funded how — and is "community-owned" then accurate?
 **Raised:** 2026-08-25 (see ConversationLog.md)
@@ -357,18 +347,6 @@ revenue, and that is the same segment carrying the collection risk.
 **What closes it:** a provision rate with a basis, or a billing structure
 (prepayment, quarterly in advance) that removes the need for one.
 **Bears on:** opex, working capital, and any decision to prioritize public-interest customers on price.
-
-## Q-20260916-01 — Does the email 1:1 rule also govern meeting transcripts?
-**Raised:** 2026-09-16 (see ConversationLog.md)
-**Context:** D-20260824-02 never archives an email thread with one or fewer
-participants besides Fletcher, because 1:1 correspondence is more likely to be
-private. A transcript of a two-person call (Fletcher with Bill Schofield, or
-with Luke Dyer) is the spoken equivalent. The recommendation was to apply the
-same participant count by default, with explicit per-meeting overrides.
-Fletcher created `meetings/` (D-20260916-01) without deciding this.
-**What closes it:** a yes or no from Fletcher, and if yes, whether the email
-rule's per-thread override carries over unchanged.
-**Bears on:** what may be saved into `meetings/`, starting with the Van Buren calls.
 
 ## Q-20260918-01 — A 15% premium over which reference price?
 **Raised:** 2026-09-18 (see ConversationLog.md)
@@ -806,6 +784,28 @@ post-2029 Standard Offer reprice, to roughly 19.9 ¢ with tax, is unmodelled;
 if a downside belongs in the plan it is that figure, chosen and labelled,
 rather than a placeholder.
 
+**Update 2026-12-05:** the rate sheet arrived. Luke Dyer sent the district's
+2026 sheet on 2026-11-23. It shows supply at 10.125 ¢, delivery at 3.949 ¢,
+and a regulatory assessment that varies by month, for a total of 17.2 ¢ to
+19.2 ¢ and an average of **18.3 ¢** from January to October. It shows a $5
+minimum bill and no demand charge. Fletcher confirmed on 2026-12-05 that the
+district has one rate for every customer, so the sheet is MOCSI's rate.
+
+The model's 12.5 ¢ is about 5.8 ¢ low. At eleven servers that is about $29,000
+a year and about $125,000 of cash through year 5 (Claude's arithmetic; the
+model has not been changed or re-run). The cause is the supply price: the
+district's 2025 annual report to the PUC shows its supplier raising the
+standard offer from 6.2 ¢ to 10.125 ¢ on 2025-04-01, so the 10.15 ¢ estimate
+above rested on a supply price that had already ended. Whether sales tax is
+added to the sheet's figures is not checked. The record is
+`vanburen/GridServiceAndRate.md`.
+
+The first count is closed: the sheet is in hand and shows no demand charge.
+What remains is the decision on the rate the model carries (the sheet's
+18.3 ¢, or a figure with a margin for the next supply reprice) and when the
+current supply price ends. Until then every package document and both decks
+carry 12.5 ¢.
+
 ## Q-20261006-01 — What stake does the host community hold in the facility?
 **Raised:** 2026-10-06 (see ConversationLog.md)
 **Context:** D-20261006-06 replaced "partly owned by the host community" with
@@ -835,3 +835,42 @@ inference, colocation cost, loan structure, or the Software and Services
 staffing).
 **Bears on:** the model, every figure in the package, the ask, slides 3
 and 14.
+
+## Q-20261201-01 — How far does Luke Dyer's clearance to name Van Buren reach?
+**Raised:** 2026-12-01 (see ConversationLog.md)
+**Context:** Fletcher said "Luke has cleared it" when asked about naming Van Buren in the investor deck. D-20261201-03 takes that to cover investor materials only (the deck and the printed prospectus). The grant deck, the grant package, and public channels stay under the quiet rule of D-20260916-02 until Fletcher says whether the clearance is general.
+
+
+## Q-20261202-02 — Which grant pays for the Van Buren facility, and does it arrive in time?
+**Raised:** 2026-12-02 (see ConversationLog.md)
+**Context:** A grant is to pay for the $1.96M facility (sized for eleven servers, D-20261202-04, D-20261202-09), made to the Town of Van Buren, which would own the equipment (Fletcher, weekly meeting of 2026-12-02). No source is named. The staged model puts Van Buren's first servers in service at month 12, and the facility memo gives 9 to 15 months from order to energized service, so the grant has to be won and the work ordered near the start of the seed year. An interim home for the month-12 servers (Loring colocation) or a later Van Buren opening (Q-20261202-04) would relieve it. The staged model also shows what a half grant and no grant do to the equity and to cash. Related: Q-20260918-03 (the facility's funding source).
+
+## Q-20261202-03 — Does NVIDIA's CUDA meet the test for a closed-source exception?
+**Raised:** 2026-12-02 (see ConversationLog.md)
+**Context:** D-20261202-07 permits closed-source software only where the project is not viable without it, and Fletcher gave NVIDIA's closed source as an example, conditionally. The 2026-12-02 comparison shows AMD costing about $186,000 of net cash a server over six years at its middle case (range $78,000 to $380,000), on asking prices and guessed utilization. Nobody has ruled that this amounts to "not viable", or said who rules on an exception and where it is recorded. Firmware raises the same question with no alternative on either vendor.
+
+## Q-20261202-04 — Does Van Buren open at month 12 or about month 18?
+**Raised:** 2026-12-02 (see ConversationLog.md)
+**Context:** The staged model and the investor deck open Van Buren at month 12 (three servers) and complete the fleet at month 24. At the weekly meeting of 2026-12-02 Fletcher told Matt and Josh the facility would be available in about 18 months, another speaker thought longer, and Fletcher allowed it might be 12. Claude asked which the plan should carry and Fletcher's next instruction (D-20261202-09) did not say, so the model stays at month 12. A later opening moves every figure after the seed: the seed server carries the business longer, both loans and Tranches 2 and 3 move, and the grant has more time. The model buys at the start of a year, so a month-18 opening needs a mid-year purchase in year 1.
+
+**Update 2026-12-05:** Fletcher gave Q1 2028 as the working plan for opening at Van Buren, to be stated to BR Smith (the hub's design firm) and to Luke Dyer. His note to Luke for Bill Schofield, sent earlier the same day, says "We're hoping for Q1 2027" for the new electrical service. The model and the decks still open Van Buren at month 12; no decision has changed them.
+
+**Update 2026-12-06:** Asked which opening date the $1M scenario should use, Fletcher said "12 months from now is Q1 2028": he reads month 12 and Q1 2028 as the same date, counted from now. That leaves the model's month 12 standing and sets aside the 18 months he gave the 2026-12-02 meeting. It holds only if the money arrives about now; the model counts months from funding. No decision was logged.
+
+**Update 2026-12-11:** The district wrote on 2026-12-07 that a new electrical service at 51 Main Street in Q1 2027 is unlikely and that "Q3 or Q4 is not out of the question" (Claude reads the year as 2027). That fits an opening in Q1 2028. The district's work starts when the project electrician gives it the service requirements, and nobody is engaged. If the service is a pole-mounted bank from the district, the 40-to-65-week pad-mount transformer leaves the schedule.
+
+## Q-20261202-05 — Who guarantees the server loans, and will a lender lend at month 12?
+**Raised:** 2026-12-02 (see ConversationLog.md)
+**Context:** D-20261202-09 borrows 80% of the price of every server after the first: $406,200 at month 12 and $1,025,300 at month 24, at 8.5% over five years, a rate that assumes a guarantee. No guarantor is named. The weekly meeting of 2026-12-02 raised two: a Maine family office guaranteeing a bank loan, and the Finance Authority of Maine once there are customers and cash flow. At month 12 the business is one server, and cash before financing is negative in years 1 and 2, so equity pays the loan payments until year 3. Without a guarantee the model's own note expects 10% to 12%, and used hardware may shorten the term.
+
+## Q-20261211-01 — Is the utility's 150 kVA transformer bank large enough for the full build, and for the hub?
+**Raised:** 2026-12-11 (see ConversationLog.md)
+**Context:** The Light & Power District wrote on 2026-12-07 that it expects to serve 51 Main Street from a pole-mounted bank of three 50 kVA transformers, which MOCSI pays for (about $9,000), and the facility budget now carries that (D-20261211-01). The facility's running load at eleven servers is about 145 kW, roughly 160 kVA, so a 150 kVA bank leaves no margin, and the budget still prices an 800 A service entrance (about 665 kVA at 480 V). The bank also carries nothing for the NorthStak hub, which may need 50 to 215 kW of its own (`vanburen/20261205-HubFirstPass.md`, a guess). Luke Dyer's wording does not say whether MOCSI pays the district for the units or buys them, and Bill Schofield has not written himself. Fletcher put the sizing question to Mandy of BR Smith on 2026-12-11, ahead of the site meeting of 2026-12-17.
+**What closes it:** A size from BR Smith's electrical engineer or the district, for MOCSI alone and for a service shared with the hub; who buys the transformers; and, if the answer is a larger unit, its cost and lead time (a 500 kVA pad-mount unit was about $45,000 and 40 to 65 weeks).
+**Bears on:** the facility budget (`Electrical` row 11, where no case now holds an allowance for a larger unit); the schedule; the 800 A service entrance and whether it is oversized; and the brief for BR Smith.
+
+## Q-20261222-01 — Is MOCSI one site, or the first of a network of town-owned sites?
+**Raised:** 2026-12-22 (see ConversationLog.md)
+**Context:** Fletcher Kittredge's Van Buren trip report (2026-12-21) found interest beyond Van Buren: another northern Maine town with municipal power, and a municipally owned fiber provider in eastern Maine with space and power in its equipment huts. The Foresight application already proposes a guarantee layer for a network of small community sites (D-20261029-01). Nothing in the plan yet says whether MOCSI's own entity, finances or deck should assume more than one host town.
+**What closes it:** a decision on whether the next site is in scope for the current raise, or a later stage.
+**Bears on:** the deck's market slide, the staged launch's later stages, and Q-20260825-01.
