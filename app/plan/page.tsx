@@ -14,7 +14,7 @@ const DECK_URL = "/mocsi/MOCSI-InvestorDeck.pdf";
 
 const PROSPECTUS_URL = "/mocsi/MOCSI-Prospectus.pdf";
 
-const PACKAGE_ZIP = "/mocsi/mocsi-package-november-2026.zip";
+const PACKAGE_ZIP = "/mocsi/mocsi-package-december-2026.zip";
 
 const AGENT_PROMPT = `Place: [your region or community]
 
@@ -52,7 +52,7 @@ export default function PlanPage() {
           for the staged plan below. They are drafts and not an offer of
           securities. The most recent full package is{" "}
           <a href={PACKAGE_ZIP} className="hover:text-brand">
-            0e13319 (November 2026)
+            9d81aed (December 2026)
           </a>
           .
         </p>
@@ -386,7 +386,7 @@ export default function PlanPage() {
               </a>
               —or{" "}
               <a href={PACKAGE_ZIP} className="hover:text-brand">
-                download the November 2026 package (zip)
+                download the December 2026 package (zip)
               </a>{" "}
               and read everything. Figures will keep changing.
             </p>

@@ -3,6 +3,28 @@
 Every figure in the grant package comes from two spreadsheets. This file says
 which, so that changing an input never leaves a document behind.
 
+## Which plan the documents quote
+
+Since D-20261202-09 every document and both decks quote the **staged launch**:
+one air-cooled server in a rented room, then the host facility; equity in
+three tranches, loans for most of the later servers' price, and a grant for the
+facility. `scripts/tranches.py` builds that plan as `StagedLaunchModel.xlsx`
+from the compute workbook's inputs (Inputs section G) and records its
+financing in `build/tranches.json`. `scripts/facts.py` reads the plan's
+revenue, cost, fleet, and tax rows from `StagedLaunchModel.xlsx`, its
+financing from `build/tranches.json`, and the facility from
+`FacilityUpgradesModel.xlsx` re-run at the size the plan needs (eleven servers).
+
+The compute workbook's own base case is still the eight-server launch. Its
+`Scenarios`, `Scenario_*`, `FleetSweep`, `LaunchRamp`, `CoolingCases`,
+`Financing`, and `LaunchYearMonthly` sheets describe that launch, and no
+document quotes them. The build still regenerates and checks them, because
+`tranches.py` starts from that workbook. Retiring them (making the staged
+launch the workbook's base case) is the remaining part of step 2 of
+D-20261202-03. Read the rest of this file with that in mind: where it says
+the package quotes the full build, the sweep, or the Financing sheet, it
+describes the base workbook's machinery, not the documents.
+
 ## The chain
 
 ```
@@ -31,7 +53,14 @@ NvidiaUsedLiquidCooledModel.xlsx              (fleet, revenue, cost, financing)
   |                                  Scenario_FullBuildFinanced sheets
   |                                  (printable summaries; it proves the
   |                                  switch reproduces each one)
-  |        each of the three records the model fingerprint it ran against
+  +--> scripts/tranches.py   --> build/tranches.json + the Tranches sheet:
+  |                                  the three investor tranches (one server
+  |                                  at Brunswick Landing from Inputs section G,
+  |                                  the Pilot, the Full build), the last two
+  |                                  as equity and as loans. Reads
+  |                                  build/scenarios.json, so it runs after
+  |                                  scenarioSheets.py (`make tranches`)
+  |        each of the four records the model fingerprint it ran against
   |
   |  scripts/facts.py  proves both workbooks' stored values are current, then
   |                    runs the compute model three times (grant, half, financed)
@@ -41,6 +70,7 @@ scripts/build/facts.json                      (the single source of every
   +--> scripts/renderDocs.py --> ComputeNarrative.md
   |                              External/FacilitySummary.md
   |                              External/FinancialSummary.md
+  |                              External/Prospectus.md (the printed handout)
   |                              External/CoverLetter.md
   |                              Review/ReviewCoverNote.md
   |                              FacilityUpgrades/FacilityUpgradesMemo.md
@@ -49,12 +79,20 @@ scripts/build/facts.json                      (the single source of every
   |                              ../README.md (file index from git ls-files and
   |                              templates/ReadmeFiles.json; an undescribed file stops the build)
   |                              (from templates/*.md.tmpl)
-  +--> scripts/patchDeck.py  --> ComputeGrantDeck.pptx text boxes and notes
-  |                              (from templates/DeckText.md), tables and charts
-  |                              (from templates/deck.json)
-  +--> scripts/makeDocs.py   --> External/*.pdf including the deck PDF,
+  +--> scripts/patchDeck.py  --> each deck in lib.DECKS, text boxes and notes
+  |                              from its words file, tables and charts from its spec:
+  |                              ComputeGrantDeck.pptx (templates/DeckText.md, deck.json)
+  |                              InvestorDeck.pptx (templates/InvestorDeckText.md,
+  |                              investorDeck.json)
+  |                              InvestorDeckAffordability.pptx, InvestorDeckCustomer.pptx
+  |                              (templates/InvestorDeck{Affordability,Customer}Text.md,
+  |                              investorDeck{Affordability,Customer}.json; layout from
+  |                              scripts/investorDeckLayout.js)
+  +--> scripts/makeDocs.py   --> External/*.pdf including both deck PDFs,
+  |                              External/Prospectus.pdf (pandoc to HTML, then
+  |                              WeasyPrint with templates/prospectus/)
   |                              docx copies, and Review/ copies of both
-  |                              workbooks and the deck
+  |                              workbooks and both decks
   +--> scripts/testChecker.py      plants errors (49 assertions); the checker must catch all
   +--> scripts/checkConsistency.py proves every figure (below)
 ```
@@ -90,9 +128,13 @@ fails loudly on the first problem.
   holds only outside facts, each with its source. Cited research may be typed
   between `<!-- sourced -->` and `<!-- /sourced -->`, where the citation sits
   in the text; a computed figure must still be a token.
-- **The deck matches the model.** Every text box and note (`DeckText.md`) and
-  every table cell `deck.json` lists must equal its render on the shape pinned
-  to its address by shape id; a text box with no entry in `DeckText.md` stops
+- **Each deck matches the model.** The build writes the decks listed in
+  `lib.DECKS`: the grant deck (`DeckText.md`, `deck.json`), the earlier investor deck
+  (`InvestorDeckText.md`, `investorDeck.json`), and the two Public AI-style investor
+  decks, affordability and customer (`InvestorDeck{Affordability,Customer}Text.md`,
+  `investorDeck{Affordability,Customer}.json`). Every text box and note in a
+  deck's words file and every table cell its spec lists must equal its render on the shape pinned
+  to its address by shape id; a text box with no entry in the words file stops
   the build; literal text may carry only allowlisted figures, and each chart's categories, series,
   and values must equal what `patchDeck.py` would draw.
 - **Generated results are fresh.** Every `build/*.json` result records a
@@ -124,8 +166,9 @@ once published 1,184 for a total of $1,184,500.
 | Anything in the facility workbook | recalculate it, copy the new charges (`Summary!F40`, `F37`, rounded) and design load (`F26`) into `Inputs!B45:B47`, then as above (a change to the compute's electricity rate, `Inputs!B11`, must also be copied into `Cooling!B70`); `facts.py` stops the build until the copy matches |
 | Launch timing (`LaunchYearMonthly` B6-B10) or the cushion (`Financing` B7) | `build.sh --sweep --cooling --scenarios`; the ask is sized from them, so every financing figure moves |
 | Loan rate, term, or cushion (`Financing` B5-B7) | `build.sh`; the ask, the repayment prose, and both cash tables move |
-| Any wording | edit the template in `templates/` (`DeckText.md` for the deck's words, `deck.json` for its tables), never the rendered file |
-| A slide's shapes | run `scripts/deckScan.py`, which prints each shape's address and id, and re-map `DeckText.md` headings and `deck.json` pins; `patchDeck.py` refuses a shape whose id no longer matches |
+| Any wording | edit the template in `templates/` (`DeckText.md` and `deck.json` for the grant deck's words and tables, `InvestorDeckText.md` and `investorDeck.json` for the investor deck's), never the rendered file |
+| The two Public AI-style investor decks' layout | edit `scripts/investorDeckLayout.js`, run it (`node investorDeckLayout.js`; add `--words` only to regenerate the words files and specs from the text in the script, which overwrites edits made there), then `scripts/pinDeck.py InvestorDeckAffordability InvestorDeckCustomer` and the build |
+| A slide's shapes | run `scripts/deckScan.py` (name a deck, `InvestorDeck` for one, to list only it), which prints each shape's address and id, and re-map that deck's words-file headings and spec pins; `patchDeck.py` refuses a shape whose id no longer matches |
 
 Scripts that change a workbook do it through `lib.editWorkbook`: they save to a
 temp copy, recalculate it, and rename it over the original only on success.
@@ -140,7 +183,7 @@ naming the source to edit. After moving the edit into its source, run
 
 Every rendered document (`ComputeNarrative.md`, the four `.md` files in
 `External/` and `Review/`), every PDF and docx, and the copies in `Review/`.
-In the deck, every word (`DeckText.md`) and every table and chart (`deck.json`);
+In each deck, every word (its words file) and every table and chart (its spec);
 layout, colour, images, and slide order stay in the `.pptx`.
 
 The `FleetSweep`, `LaunchRamp`, `CoolingCases`, `Scenario_Pilot`,
