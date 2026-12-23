@@ -10,7 +10,8 @@ export const metadata: Metadata = {
     "MOCSI's active plan: research, financial models, site evaluations, and a reusable package for community-scale compute—showing our work as we go.",
 };
 
-const DECK_URL = "/mocsi/MOCSI-InvestorDeck.pdf";
+const COMMUNITY_DECK_URL = "/mocsi/MOCSI-CommunityDeck.pdf";
+const INVESTOR_DECK_URL = "/mocsi/MOCSI-InvestorDeck.pdf";
 
 const PROSPECTUS_URL = "/mocsi/MOCSI-Prospectus.pdf";
 
@@ -48,8 +49,8 @@ export default function PlanPage() {
           communities can follow along and reuse what&apos;s useful.
         </p>
         <p className="pai-body mt-2 max-w-2xl">
-          The deck and the financing prospectus were updated in December 2026
-          for the staged plan below. They are drafts and not an offer of
+          The community deck, the investor deck, and the financing prospectus
+          were updated in December 2026 for the staged plan below. They are drafts and not an offer of
           securities. The most recent full package is{" "}
           <a href={PACKAGE_ZIP} className="hover:text-brand">
             9d81aed (December 2026)
@@ -57,12 +58,13 @@ export default function PlanPage() {
           .
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <Button href={DECK_URL}>Open the deck (PDF)</Button>
+          <Button href={COMMUNITY_DECK_URL}>Community deck (PDF)</Button>
+          <Button href={INVESTOR_DECK_URL}>Investor deck (PDF)</Button>
           <Button href={PROSPECTUS_URL}>Read the prospectus (PDF)</Button>
           <Button href="mailto:hello@publicai.co">Contact us</Button>
         </div>
         <p className="pai-body mt-4 max-w-2xl text-[var(--pai-gray-500)]">
-          This page, the deck, the prospectus, and the package have not been
+          This page, the decks, the prospectus, and the package have not been
           reviewed by counsel. Every figure is a mid-case planning estimate,
           not a quote or an audited financial, and nothing here is an offer to
           sell or a solicitation of an offer to buy securities.
@@ -362,7 +364,7 @@ export default function PlanPage() {
               scoping a community-scale compute facility somewhere else, start
               with the{" "}
               <a
-                href={DECK_URL}
+                href={COMMUNITY_DECK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-brand"
