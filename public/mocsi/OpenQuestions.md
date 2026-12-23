@@ -161,6 +161,8 @@ of the pattern recorded at D-20260821-06 (sovereignty), D-20260824-11
 ("hybrid RAG") — a phrase doing more work than the facts support. Funders
 and journalists will test this one.
 
+**Added 2026-12-22, from the team's Slack:** the structure has been argued several times without a decision. January 2026: Josh Tan argued against a cooperative (the structure carries its own risks) and suggested a benefit corporation; Matt Victor preferred a stakeholder-owned LLC. September 2026: Josh and Matt agreed that MOCSI itself stays a for-profit business and nonprofits drive the service layer; Matt floated a for-profit operating company beside a nonprofit education arm, and Partners in Democracy as a possible service-layer partner. 2026-12-01: a for-profit business with a consensus proto-board (D-20261222-11). Which entity holds the facility, and on what terms the host town takes part, is still open.
+
 ## Q-20260902-02 — What exactly is the town offering in exchange for ownership or governance rights, and in what entity would it sit?
 **Raised:** 2026-09-02 (see ConversationLog.md)
 **Context:** Luke Dyer indicated the town would consider discounts — rent,
@@ -839,6 +841,7 @@ and 14.
 ## Q-20261201-01 — How far does Luke Dyer's clearance to name Van Buren reach?
 **Raised:** 2026-12-01 (see ConversationLog.md)
 **Context:** Fletcher said "Luke has cleared it" when asked about naming Van Buren in the investor deck. D-20261201-03 takes that to cover investor materials only (the deck and the printed prospectus). The grant deck, the grant package, and public channels stay under the quiet rule of D-20260916-02 until Fletcher says whether the clearance is general.
+**Added 2026-12-22:** before D-20261201-03, Matt Victor asked (2026-11-16) that public content not name possible sites. That request predates the clearance and still bears on public channels.
 
 
 ## Q-20261202-02 — Which grant pays for the Van Buren facility, and does it arrive in time?
@@ -874,3 +877,20 @@ and 14.
 **Context:** Fletcher Kittredge's Van Buren trip report (2026-12-21) found interest beyond Van Buren: another northern Maine town with municipal power, and a municipally owned fiber provider in eastern Maine with space and power in its equipment huts. The Foresight application already proposes a guarantee layer for a network of small community sites (D-20261029-01). Nothing in the plan yet says whether MOCSI's own entity, finances or deck should assume more than one host town.
 **What closes it:** a decision on whether the next site is in scope for the current raise, or a later stage.
 **Bears on:** the deck's market slide, the staged launch's later stages, and Q-20260825-01.
+
+## Q-20261222-02 — Is the Maine State Library a MOCSI partner, or the user of a separate data layer?
+**Raised:** 2026-12-22 (see ConversationLog.md)
+**Context:** The State Librarian told Matt Victor in May 2026 that the library had money for AI literacy and was interested in the data center and in a Public AI library project, and the library was on the July list of hoped-for anchor partners. In October Fletcher Kittredge pointed out a conflict: MOCSI promises customers control over their information, while the library's laws and funding require it to make most of its information public. Matt then proposed a separate "Maine sovereign data layer" for librarians and archivists, outside MOCSI. Nothing since says which it is.
+**What closes it:** a decision on whether the library is a customer, a partner in the service layer, or a separate project MOCSI only supplies compute to.
+**Bears on:** the service layer, the customers slide, and grant applications that name the library.
+
+## Q-20261222-03 — What does MOCSI ask of Senator Angus King?
+**Raised:** 2026-12-22 (see ConversationLog.md)
+**Context:** On 2026-12-07 Fletcher Kittredge met Senator King on a delayed flight to Washington; the senator asked for a briefing as a follow-up. Fletcher said he would brief him once the team agreed what its ask is. No ask has been recorded.
+**What closes it:** an agreed ask (for example federal grant routes for the facility, or support for a loan guarantee, see Q-20261202-05) and a briefing date.
+
+## Q-20261222-04 — Are the state legislature assistants MOCSI's first anchor workload?
+**Raised:** 2026-12-22 (see ConversationLog.md)
+**Context:** In December 2026 Matt Victor moved Maine's legislature assistant (MEPLE) from a commercial model to Public AI's inference service, as a first step toward MOCSI serving the Maine and other state projects of the same kind. It went live on 2026-12-17 after fixes for timeouts and token budgets. Matt has given an estimate of the yearly token spend across these projects (in the CRM, not here). This is the first steady, mission-aligned workload the team runs itself, but the plan's customer list and the deck's customers slide do not mention it.
+**What closes it:** a decision on whether to count this work as a committed customer, an anchor letter of intent, or only a demand signal, and on what models it needs MOCSI to run.
+**Bears on:** Q-20260821-01 (excess versus constrained capacity), the customers slide (D-20261222-08).

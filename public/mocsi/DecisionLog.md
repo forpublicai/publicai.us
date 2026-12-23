@@ -5927,3 +5927,79 @@ Later the same day, at Josh's ask ("note federal opportunity zone in Brunswick s
 **Alternatives rejected:** A revenue-in, money-out pair of rings, and a 3D pie with an overlay (Josh preferred the single ring of GPU use). The industry idle average as the ring's segment (the model's own figure is used, the average is the footnote).
 **Dissent:** Claude's. (1) As before, both layout `.pptx` files were built with python-pptx and pinned by text to the regenerated words files; `make` has not run. (2) The ring's label lines are placed for the current shares; a large change in the model needs the layout run again. (3) The customers slide rests on conversations, not contracts; the company types on its second card are Claude's examples. The appendix still lists customer letters of intent as open. (4) The Van Buren slide had lost its layout relationship in D-20261221-03's file; both files now carry it.
 **Bears on:** `GrantPackage/InvestorDeckAffordability.pptx`, `GrantPackage/InvestorDeckCustomer.pptx`, both decks' words files and specs, `scripts/investorDeckLayout.js`, `scripts/renderDocs.py`, `scripts/patchDeck.py`, `scripts/checkConsistency.py`, `research/20261221-InvestorDeckBenchmarks.md`.
+
+## D-20261222-09 — How MOCSI got here, from the team's Slack: January to August 2026
+**Date:** 2026-12-22 (backfilled; covers 2026-01-13 to 2026-08-21)
+**Decision:** D-20261222-01 summarized the record before this log from email and call summaries. The team's private Slack channel, readable for the first time on 2026-12-22, adds these choices:
+- **2026-01-25: a first number.** Matt Victor's first financial sketch put the capital needed at $1M to $1.5M.
+- **2026-02-22 to 2026-02-24: who does what.** Josh Tan took foundations and investors, Matt took Maine partners and the state, and everyone else worked relationships as they could. Josh proposed reusing the publicai.us domain as the public, community-facing site. It became that site.
+- **2026-02-25: fund on enough detail, and give it back if it fails.** Matt proposed raising money on a plan detailed enough to be honest about status, working out the rest while funding arrived, and returning the money if the plan proved infeasible. He ranked customers as Maine businesses, government and universities first, mission-aligned organizations second, and New England third, and described the pitch as "organic", locally produced compute. Tom Law dissented: nobody had shown who the customer is, what they need, or that a rack of GPUs is the right answer, and he wanted that shown before fundraising.
+- **2026-06-25 to 2026-06-26: the name and the mission.** At the in-person workshop the team heard that most Mainers distrust AI and data centers, and that a project led by Democratic-coded institutions needs voices from across the aisle. The mission was put as Maine's own knowledge serving the people of Maine. The name MOCSI came from an advisor, and "a local compute trust for Maine" led the descriptions.
+- **2026-07-01: owners for the next workshop.** Financials went to Josh, Ben Polsky and Fletcher Kittredge, structure to Matt and Josh, and site to Matt, Kerem Durdag, Tom and a legal adviser.
+- **2026-07-24 to 2026-07-29: Van Buren enters, and a requirement drops.** Matt's first call with the town of Van Buren found municipal power at about half its neighbors' price, space in the town's connectivity center, and interest in trading discounts for ownership or governance rights. Fletcher pointed out that Van Buren is not on MOOSEnet, the state's research network, which had been stated as a requirement, and judged the site's advantages worth more than that connection. The requirement was not carried forward.
+**Reasoning:** Same as D-20261222-01: the log starts on 2026-08-21, and a reader reusing the plan needs the path as well as the conclusions. The channel shows the earliest dissent (Tom's "who is the customer") and the MOOSEnet trade-off, neither of which the email record held.
+**Alternatives rejected:** One entry per choice (most of these were stated in a message or two, too thin for separate entries). Folding this into D-20261222-01 (the log is append-only).
+**Dissent:** Tom Law's 2026-02-25 objection is recorded above; the customer question it raised is still live as Q-20260821-01.
+**Sources:** #maine Slack channel, 2026-01-13 to 2026-08-21 (summarized in the MOCSI CRM's `slack/` folder).
+
+## D-20261222-10 — November 2026: a private compute raise and a grant-funded community data center, run in parallel
+**Date:** 2026-12-22 (backfilled; decided 2026-11-04)
+**Decision:** After separate calls with Matt Victor and Josh Tan, Fletcher Kittredge set out two efforts run side by side. (1) A privately financed compute raise, pitched as ready to start with a plan and a first space at Brunswick Landing: Josh leads with investors, Fletcher does the daily work, and Tom Law helps with integration. (2) A grant-funded first community data center aimed at Van Buren: Matt leads with grant funders and Fletcher executes at his direction. publicai.us would speak to both audiences: Josh updated the site for compute investors (the prospectus went up on 2026-11-05), and Fletcher was to build a separate landing page for funders of the community data center.
+**Reasoning:** The compute side could move on investor money without waiting for a facility grant, and the facility needed grant funders who would not buy equity. Splitting the work by audience let each lead talk to the people they already knew.
+**Alternatives rejected:** Keeping compute and facility in one raise, as the October package did.
+**Dissent:** Fletcher said plainly that the private raise "will not meet the goal of publicly owned compute", which sits uneasily with D-20260826-01. Matt (2026-11-05) argued that splitting "compute" from "data center" would confuse outsiders, and that the two depend on each other because organic compute needs the community's participation. D-20261202-03 later folded both into one staged launch, which answers part of his objection; how the investor pitch links compute to community ownership is still a live question for the decks.
+**Revises:** none directly; D-20261201-02 and D-20261202-03 built on this split.
+**Sources:** team group message thread (Fletcher, Josh, Matt), 2026-11-04 to 2026-11-05.
+
+## D-20261222-11 — The 2026-12-01 call: a proto-board, Public AI's name on the building, and a for-profit operating business
+**Date:** 2026-12-22 (backfilled; decided 2026-12-01)
+**Decision:** On the call that also set the tranches (D-20261201-02), Fletcher Kittredge and Josh Tan agreed:
+- **A proto-board** of Fletcher, Josh, Matt Victor and an adviser (the AI summary writes "Akram" and "Karam"; probably Kerem Durdag, unverified) makes decisions by consensus until amounts of capital large enough to need formal tie-breaking. Fletcher was to approach the adviser in early January.
+- **Public AI's logo goes on the data center**, to mark it as part of an open alternative to proprietary AI services.
+- **MOCSI is a for-profit business** that pays its people in the middle of the market range; the costs of starting the organization may be paid from grants.
+- **Small, distributed hubs** in existing buildings on the existing grid, to avoid permitting fights and heavy power and cooling work.
+- **A formal but flexible collaboration with the Maine college already logged as a partner** (D-20260928-01), perhaps by memorandum, mainly for interns, with another Maine college contacted first so it does not hear of it second-hand.
+**Reasoning:** A seed raise needs someone able to decide quickly, and a small consensus group can do that before there is an entity or a board. The branding ties MOCSI to the wider Public AI movement, which funders already know. The for-profit choice follows Josh's position (stated in September) that MOCSI itself is a business and nonprofits run the service layer.
+**Alternatives rejected:** Waiting for a formal board before taking money; a cooperative or nonprofit operating entity (see Q-20260825-01).
+**Dissent:** Fletcher warned that $500k is probably too little to finish a prototype (recorded in D-20261201-02). The board's members other than Fletcher and Josh were named by an AI summary and have not been confirmed with them.
+**Bears on:** Q-20260825-01 (which entity holds what).
+**Sources:** Josh's notes from the 2026-12-01 call, posted in #maine on 2026-12-01 (an AI meeting summary; AI can make mistakes).
+
+## D-20261222-12 — Nothing purely AI-written goes out; reviewers work in Drive and figures change in the model
+**Date:** 2026-12-22 (backfilled; decided 2026-10-03 to 2026-10-13)
+**Decision:** (1) No narrative text that is purely AI-generated is published or sent outside the team; a person rewrites it first. (2) Reviewers who do not use the repository edit generated Google Docs and Slides copies in Suggesting mode; changes are carried back into the sources by hand, and any change to a figure goes in as a comment and is made in the model, so every document stays consistent. (3) Packages for outside readers sit in dated Drive folders, "Investor Documents YYYY-MM-DD" (a stable place to send investors) and "Internal Package YYYY-MM-DD" (for review).
+**Reasoning:** Josh Tan's review of the rebuilt website (2026-10-03) found the copy bloated and recognisably AI-written, which he said alienates readers and hides the real content. Matt Victor proposed the rule on 2026-10-12 and the team agreed. Fletcher Kittredge set up the review path and the folders the same week.
+**Alternatives rejected:** Publishing the full rebuilt site at once (Josh asked for human-written copy added to the current site in small steps; see D-20261005-01).
+**Dissent:** Fletcher noted that human rewriting then became the bottleneck, and that the 2026-10-12 internal package, though accurate, could not go to outsiders until rewritten. Whether it was ever cleared was not recorded.
+**Bears on:** D-20261016-05 (Claude drafts the site copy, Fletcher rewrites it), which applies the same rule to the website.
+**Sources:** #maine, 2026-10-03; team group messages, 2026-10-11 to 2026-10-13.
+
+## D-20261222-13 — The pilot promises expected uptime, not a guarantee
+**Date:** 2026-12-22 (backfilled; decided 2026-10-12)
+**Decision:** For the pilot, MOCSI says it expects about 99% uptime rather than promising 99.9%. It designs toward Tier 2 practice while expecting Tier 1 in fact, has N+1 for most systems but not all, and keeps a contingency plan for outages, which may include moving load to a rented cloud provider at extra cost. Customers who need commercial-grade reliability are told plainly that the pilot is a step below it.
+**Reasoning:** Tom Law, 2026-10-12: running 8 or 16 GPUs is not the hard part; full redundancy with automatic switch-over for every system is what makes a small site expensive. Matt Victor accepted this as the honest offer for the report. Josh Tan added that most inference for small open models is already sold on an "as is" basis and can be covered by workarounds in software; enterprise and bare-metal customers expect more.
+**Alternatives rejected:** Building the pilot to full N+1 with switch-over everywhere (the cost would sink a pilot); promising 99.9% and hoping.
+**Bears on:** D-20260921-06 (the full build's air cases levelled to N+1), D-20261029-01 (a network of sites reaching higher availability by routing around a failed site).
+**Sources:** #maine, 2026-10-11 to 2026-10-13.
+
+## D-20261222-14 — Three small rules from Slack: the name, the logo, and how Matt is described
+**Date:** 2026-12-22 (backfilled; decided 2026-08-29 and 2026-11-05)
+**Decision:** (1) MOCSI is not marketed as "Moxie", to avoid any trademark argument with the soft-drink brand, though the team may still say it aloud. (2) The logo is not made with AI; a human illustrator draws it. (3) Matt Victor is described as "Partnerships + Governance Lead. Technologist and lawyer at Partners in Democracy; Harvard fellow." He is never described as the project's lawyer or counsel.
+**Reasoning:** (1) Fletcher Kittredge raised the trademark risk and Matt agreed it was small but not worth taking. (2) Matt, 2026-08-29, in line with D-20261222-12. (3) Matt, 2026-11-05: describing him as counsel would imply a legal engagement that does not exist.
+**Alternatives rejected:** A pun logo playing on the soft drink (Tom Law offered one).
+**Sources:** #maine, 2026-08-28 to 2026-08-29; team group messages, 2026-11-05.
+
+## D-20261222-15 — The waitlist form is MOCSI's letter of intent
+**Date:** 2026-12-22 (backfilled; decided 2026-09-15 to 2026-10-23)
+**Decision:** A customer's letter of intent is the form at publicai.us/waitlist. It asks for organization, kind, location, monthly compute in dollars, how much of a premium for local compute the customer would accept, timing, and whether MOCSI may cite it to funders. Submissions reach Josh Tan, Matt Victor and Fletcher Kittredge. Fletcher keeps the form current and is the person to ask for the current version.
+**Reasoning:** Josh moved the LOI from a document template to a form on 2026-09-15 and folded it into the waitlist on 2026-09-20, so every sign-up arrives in the same shape. The first letter (2026-09-07, OpenMined) asked for GPU-hours, which MOCSI could not price before it owns GPUs; Josh suggested asking for a dollar figure, which the form does.
+**Alternatives rejected:** A signed document template for each customer (slower to collect, and partners had to ask for the latest version).
+**Dissent:** Whether to rename the form "Letter of Intent" on the site was left open.
+**Sources:** #maine, 2026-09-07 to 2026-10-23; team group messages, 2026-10-22.
+
+## D-20261222-16 — How the team pitches: one set of numbers, short answers, no side quests
+**Date:** 2026-12-22 (decided 2026-09-09 to 2026-12-21)
+**Decision:** In investor and funder conversations the team (1) gives short, direct answers and stays on MOCSI; (2) uses one set of numbers, the deck's: $4.36M in total, made of $1.05M of equity, $1.43M of server loans and a $1.88M grant for the facility; (3) makes fewer claims about request routing, and none about routing to local hospitals, a part of the plan the team has never worked out; and (4) offers to host funders in Maine to see the sites and meet the stakeholders.
+**Reasoning:** Josh Tan's notes after investor calls. 2026-09-09: answers ran long and wandered into other projects. 2026-12-21: in two calls the figures moved between answers, and a question about routing to hospitals took up time on something the team had not discussed. The figures are the package's own (D-20261211-01).
+**Alternatives rejected:** Quoting tranche figures or ranges in conversation (they drifted and confused listeners).
+**Sources:** #maine, 2026-09-09 and 2026-12-21; the 2026-12-21 debrief in the MOCSI CRM.
