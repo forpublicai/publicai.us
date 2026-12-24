@@ -2,6 +2,7 @@
   {
     "id": "fletcher-kittredge",
     "name": "Fletcher Kittredge",
+    "group": "core",
     "role": "Fractional CEO",
     "oneLineBio": "Founder of GWI, Maine's B Corp internet provider.",
     "bio": "Fletcher founded and led GWI (Great Works Internet) in Biddeford for three decades, building it into Maine's first B Corp-certified telecom carrier. He also chairs the ConnectME Authority Advisory Board and serves on the board of the Maine Center for Public Interest Reporting.",
@@ -12,6 +13,7 @@
   {
     "id": "joshua-tan",
     "name": "Joshua Tan",
+    "group": "core",
     "role": "Product Lead",
     "oneLineBio": "Leads tech at Current AI and product and strategy for Public AI.",
     "bio": "Josh leads product and strategy for the movement for public AI, building AI as public infrastructure. He is also CTO at Current AI, a global nonprofit building public options for AI.",
@@ -22,8 +24,9 @@
   {
     "id": "matthew-victor",
     "name": "Matthew Victor",
-    "role": "Governance Lead",
-    "oneLineBio": "Technologist and lawyer at Harvard and Partners in Democracy.",
+    "group": "core",
+    "role": "Partnerships + Governance Lead",
+    "oneLineBio": "Technologist and lawyer at Partners in Democracy; Harvard fellow.",
     "bio": "Matt leads digital infrastructure initiatives at Partners in Democracy, where he is responsible for developing the Massachusetts Platform for Legislative Engagement (MAPLE) and related civic technology systems that strengthen participatory lawmaking and public deliberation. He was previously an associate at Bernstein Shur.",
     "photo": "/people/matthew-victor.jpg",
     "linkUrl": "https://www.linkedin.com/in/matthew-victor-684b9459",
@@ -32,7 +35,8 @@
   {
     "id": "ben-polsky",
     "name": "Ben Polsky",
-    "role": "Infrastructure Lead",
+    "group": "advisor",
+    "role": "Advisor, Infrastructure",
     "oneLineBio": "Data center and broadband infrastructure strategist at Vivacity and Stanford.",
     "bio": "Ben is Director of Partnership and Business Development at Vivacity Infrastructure Group, focused on data center and utility partnerships. He previously managed California's $3.87 billion open-access middle-mile broadband program and is a Fellow at Stanford's McCoy Center for Ethics in Society.",
     "photo": "/people/ben-polsky.jpg",
@@ -40,18 +44,9 @@
     "linkLabel": "LinkedIn"
   },
   {
-    "id": "joe-oliva",
-    "name": "Joe Oliva",
-    "role": "Community Lead",
-    "oneLineBio": "Outreach and Communications Director at GrowSmart Maine.",
-    "bio": "Joe is Outreach and Communications Director at GrowSmart Maine, where he leads advocacy outreach, events, and communications for the statewide smart-growth nonprofit. He previously led outreach at the Maine Broadband Coalition and is a Colby College graduate.",
-    "photo": "/people/joe-oliva.jpg",
-    "linkUrl": "https://www.linkedin.com/in/joe-oliva-3a7378174",
-    "linkLabel": "LinkedIn"
-  },
-  {
     "id": "tom-law",
     "name": "Tom Law",
+    "group": "advisor",
     "role": "Advisor, Infrastructure",
     "oneLineBio": "Founder and CEO of Oak AI, a Maine-based applied-AI startup.",
     "bio": "Tom founded Oak AI in Portland to build AI tools that give people more agency and privacy online. He previously spent over a decade in engineering leadership roles across wireless, energy, and robotics.",
@@ -62,6 +57,7 @@
   {
     "id": "richard-qualey",
     "name": "Richard Qualey",
+    "group": "advisor",
     "role": "Advisor, Energy & Environmental Law",
     "oneLineBio": "Energy and environmental law attorney at Bernstein Shur.",
     "bio": "Richard is an energy and environmental attorney at Bernstein Shur who pairs a chemical engineering background with legal counsel on land use, environmental compliance, and regulatory matters. He previously clerked for the Maine Supreme Judicial Court.",
@@ -72,6 +68,7 @@
   {
     "id": "kerem-durdag",
     "name": "Kerem Durdag",
+    "group": "advisor",
     "role": "Advisor",
     "oneLineBio": "President & COO of Great Works Internet (GWI).",
     "bio": "Kerem Durdag is President and COO of GWI, Maine's B Corp-certified internet provider, where he has led rural broadband buildouts across the state. He also helped launch the Indus Fund, providing below-market loans to Maine's immigrant business community.",
@@ -82,7 +79,8 @@
   {
     "id": "sam-merkatz",
     "name": "Sam Merkatz",
-    "role": "Intern",
+    "group": "advisor",
+    "role": "Advisor",
     "oneLineBio": "Studying government and science, technology & society at Colby College.",
     "bio": "Sam Merkatz is a recent Colby College graduate who studied government and science, technology, and society, with a focus on tech policy and regulation. He previously interned as a Virtual Student Federal Service fellow at the U.S. Department of State and won Colby's 2025 Government Department Prize.",
     "photo": "/people/sam-merkatz.jpg",

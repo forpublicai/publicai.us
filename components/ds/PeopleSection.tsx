@@ -41,10 +41,10 @@ function PersonPhoto({ name, photo }: { name: string; photo: string | null }) {
   );
 }
 
-export default function PeopleSection() {
+function PeopleList({ group }: { group: "core" | "advisor" }) {
   return (
     <ul className="mt-2">
-      {people.map((person) => (
+      {people.filter((person) => person.group === group).map((person) => (
         <li key={person.id} className="pai-hairline-top flex items-start gap-3 py-3">
           <PersonPhoto name={person.name} photo={person.photo} />
           <div className="min-w-0 flex-1">
@@ -65,5 +65,16 @@ export default function PeopleSection() {
         </li>
       ))}
     </ul>
+  );
+}
+
+export default function PeopleSection() {
+  return (
+    <>
+      <h3 className="pai-section mt-3">Core team</h3>
+      <PeopleList group="core" />
+      <h3 className="pai-section mt-6">Advisors</h3>
+      <PeopleList group="advisor" />
+    </>
   );
 }

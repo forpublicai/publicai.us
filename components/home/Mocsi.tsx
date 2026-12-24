@@ -19,8 +19,7 @@ const divisions = [
   },
   {
     name: "Free access",
-    detail:
-      "For specific local services and public-interest use cases, e.g. suicide hotlines, diagnostic health screening.",
+    detail: "For specific local services and public-interest use cases.",
   },
 ];
 
@@ -34,18 +33,15 @@ export default function Mocsi() {
 
       <h3 className="pai-section mt-4">What</h3>
       <p className="pai-body mt-2 max-w-2xl">
-        MOCSI is a planned community-scale data center (8-16 GPUs, &lt;$1M
-        capex) in Maine with local ownership, an explicit public interest
-        focus, and an open, auditable service stack.
+        MOCSI is a planned community-scale data center in Maine with local
+        ownership, an explicit public interest focus, and an open, auditable
+        service stack.
       </p>
 
       <h3 className="pai-section mt-4">Why</h3>
       <p className="pai-body-secondary mt-2 max-w-2xl">
         Affordable compute for Maine citizens and businesses, so that
         benefits accrue to Mainers instead of distant tech companies.
-        Imagine if AI was both 50% cheaper in Maine and 50% better at the
-        stuff that we care about. That&apos;s possible when people own their
-        own compute.
       </p>
 
       <h3 className="pai-section mt-4">How</h3>

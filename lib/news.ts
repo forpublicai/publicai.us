@@ -38,18 +38,18 @@ export const news: NewsItem[] = [
   {
     date: "2026-05-01",
     parts: [
-      "We visited candidate sites and reviewed financing across Lincoln Mill in Brunswick, Loring Air Force Base, and CENTRA on Cumberland St. in Portland.",
+      "We visited candidate sites and reviewed financing.",
     ],
   },
   {
-    date: "2026-04-07",
+    date: "2026-04-14",
     parts: [
       "The Maine Legislature passed a ",
       {
         text: "data center moratorium",
-        href: "https://www.maine.gov/housedems/news/maine-house-advances-sachs-bill-establish-moratorium-data-centers-0",
+        href: "https://www.maine.gov/housedems/news/legislature-sends-bill-establishing-temporary-pause-data-centers-governors-desk",
       },
-      " led by Rep. Melanie Sachs. Governor Mills vetoed it on April 24, 2026.",
+      " led by Rep. Melanie Sachs, covering facilities of 20 megawatts or more. Governor Mills vetoed it on April 24, 2026.",
     ],
   },
   {
@@ -61,21 +61,6 @@ export const news: NewsItem[] = [
         href: "https://www.pressherald.com/2025/12/16/lewiston-votes-down-ai-data-center-project-after-public-outcry/",
       },
       ".",
-    ],
-  },
-  {
-    date: "2025-12-15",
-    parts: [
-      "Josh joked to a table of funders, “Who wants to help me build the least popular thing in America?” To his surprise, the CEO of Omidyar Network said yes.",
-    ],
-  },
-  {
-    date: "2025-12-08",
-    parts: [
-      { text: "Matt", href: "/about/" },
-      " messages ",
-      { text: "Josh", href: "/about/" },
-      ": “Is a 'pretty small' data center sufficient to make this worthwhile? Generally, Maine is fairly prime for an energy/compute play. Rural Maine gets telehealth but they close the hospitals; edtech but they close the school, etc. The highways of Maine were built by corporations that had state-mandated legal obligations to share ownership interest and governance rights with the communities affected by the highways - farmers, local biz, towns themselves. Let's run it back.”",
     ],
   },
 ];
