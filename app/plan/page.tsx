@@ -99,8 +99,8 @@ export default function PlanPage() {
               <Image
                 src="/mocsi/StackDiagram.svg"
                 alt="Diagram of MOCSI's three tracks: Software and Services, Compute, and Facilities"
-                width={720}
-                height={420}
+                width={920}
+                height={815}
                 className="h-auto w-full max-w-xl"
               />
             </div>
