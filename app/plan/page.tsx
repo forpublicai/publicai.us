@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 const toc = [
   { href: "#what", label: "What MOCSI is" },
   { href: "#projects", label: "Three projects" },
+  { href: "#build", label: "What we plan to build" },
   { href: "#sites", label: "Choosing a site" },
   { href: "#launch", label: "Staged launch" },
   { href: "#contact", label: "Get in touch" },
@@ -86,7 +87,7 @@ export default function PlanPage() {
               </li>
               <li>
                 <strong>Compute</strong> — a liquid-cooled cluster of used
-                NVIDIA datacenter GPUs, financed as equipment.
+                NVIDIA datacenter GPUs.
               </li>
               <li>
                 <strong>Facilities</strong> — electrical service, backup power,
@@ -103,6 +104,36 @@ export default function PlanPage() {
                 className="h-auto w-full max-w-xl"
               />
             </div>
+          </section>
+
+          <section id="build">
+            <h2 className="pai-h3">What we plan to build</h2>
+            <ul className="pai-body mt-2 list-disc space-y-1 pl-5">
+              <li>
+                <strong>Used GPUs.</strong> We plan to buy secondhand NVIDIA
+                datacenter GPUs, and to choose the exact model when we buy.
+              </li>
+              <li>
+                <strong>Small scale.</strong> At full size, the site would use
+                less than 1% of the 20 megawatts that Maine&apos;s 2026 data
+                center moratorium set as its threshold. The Legislature passed
+                the moratorium, and the Governor vetoed it.
+              </li>
+              <li>
+                <strong>Liquid cooling.</strong> In the permanent home, liquid
+                would carry heat away from the servers to dry coolers outside,
+                which release it to the air instead of evaporating water.
+              </li>
+              <li>
+                <strong>Heat reuse.</strong> We plan to use some of that heat to
+                help warm the building.
+              </li>
+              <li>
+                <strong>Open by default.</strong> We plan to run open-weight
+                models on open-source software, with few exceptions, and to
+                publish our technical design so other communities can copy it.
+              </li>
+            </ul>
           </section>
         </div>
       </PageSection>
@@ -135,11 +166,10 @@ export default function PlanPage() {
           <section id="launch">
             <h2 className="pai-h3">Staged launch</h2>
             <p className="pai-body mt-2">
-              A staged launch of used NVIDIA datacenter GPUs: one server in a
-              rented room first, then more servers in a permanent home. Under
-              the plan, equity pays for the first server, loans secured on the
-              hardware pay for most of every later server, and a grant pays for
-              the facility.
+              We plan to start with one eight-GPU server in a rented room, then
+              add servers in a permanent home as demand and funding allow. We
+              expect to fund this through a mix of grants and private
+              financing.
             </p>
             <p className="pai-body mt-2">
               Most of the capacity will be sold to paying customers, in Maine
