@@ -122,7 +122,9 @@ export default function PlanPage() {
               The permanent-home candidate under study is Van Buren, in
               Aroostook County. The town has a municipal utility and is
               advancing a connectivity hub, and MOCSI would put compute in it.
-              Conversations with the town are ongoing.
+              Conversations with the town are ongoing, and a community
+              engagement process there will come before any investment is
+              signed.
             </p>
           </section>
         </div>
@@ -138,6 +140,11 @@ export default function PlanPage() {
               the plan, equity pays for the first server, loans secured on the
               hardware pay for most of every later server, and a grant pays for
               the facility.
+            </p>
+            <p className="pai-body mt-2">
+              Most of the capacity will be sold to paying customers, in Maine
+              and beyond. We plan to turn what goes unused into free and
+              subsidized compute for local founders and residents.
             </p>
             <p className="pai-body mt-2 text-[var(--pai-gray-500)]">
               Demand is largely modeled; we do not yet have founding term

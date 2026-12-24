@@ -33,6 +33,17 @@
     "linkLabel": "LinkedIn"
   },
   {
+    "id": "tom-law",
+    "name": "Tom Law",
+    "group": "core",
+    "role": "Technical Strategy",
+    "oneLineBio": "Founder and CEO of Oak AI, a Maine-based applied-AI startup.",
+    "bio": "Tom founded Oak AI in Portland to build AI tools that give people more agency and privacy online. He previously spent over a decade in engineering leadership roles across wireless, energy, and robotics.",
+    "photo": "/people/tom-law.jpg",
+    "linkUrl": "https://www.linkedin.com/in/lawtomlaw/",
+    "linkLabel": "LinkedIn"
+  },
+  {
     "id": "ben-polsky",
     "name": "Ben Polsky",
     "group": "advisor",
@@ -41,17 +52,6 @@
     "bio": "Ben is Director of Partnership and Business Development at Vivacity Infrastructure Group, focused on data center and utility partnerships. He previously managed California's $3.87 billion open-access middle-mile broadband program and is a Fellow at Stanford's McCoy Center for Ethics in Society.",
     "photo": "/people/ben-polsky.jpg",
     "linkUrl": "https://www.linkedin.com/in/ben-polsky-62b549b1/",
-    "linkLabel": "LinkedIn"
-  },
-  {
-    "id": "tom-law",
-    "name": "Tom Law",
-    "group": "advisor",
-    "role": "Advisor, Infrastructure",
-    "oneLineBio": "Founder and CEO of Oak AI, a Maine-based applied-AI startup.",
-    "bio": "Tom founded Oak AI in Portland to build AI tools that give people more agency and privacy online. He previously spent over a decade in engineering leadership roles across wireless, energy, and robotics.",
-    "photo": "/people/tom-law.jpg",
-    "linkUrl": "https://www.linkedin.com/in/lawtomlaw/",
     "linkLabel": "LinkedIn"
   },
   {

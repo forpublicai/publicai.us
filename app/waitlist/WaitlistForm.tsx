@@ -382,6 +382,12 @@ export default function WaitlistForm() {
         </p>
       )}
 
+      <p className="pai-body text-[var(--pai-gray-500)]">
+        When you sign up, we send your details to an AI service that searches
+        the web for background on you and your organization, so we can follow
+        up.
+      </p>
+
       <Button type="submit" disabled={pending}>
         {pending ? "Joining…" : "Join the waitlist"}
       </Button>

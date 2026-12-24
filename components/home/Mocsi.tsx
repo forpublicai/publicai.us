@@ -3,6 +3,42 @@ import Button from "@/components/ds/Button";
 import PageSection from "@/components/ds/PageSection";
 import { services } from "@/lib/services";
 
+const pillars = [
+  {
+    name: "Small",
+    detail:
+      "A room in an existing building, on the town's existing power grid. No new campus.",
+  },
+  {
+    name: "Local",
+    detail:
+      "The host community has a real stake, and we plan for local staff to help run it.",
+  },
+  {
+    name: "Useful",
+    detail:
+      "We plan to use server heat to help warm the building, and to turn spare compute into free and subsidized grants for local founders and residents.",
+  },
+];
+
+const status = [
+  {
+    name: "Live now",
+    detail:
+      "Public AI Chat, the aquaculture licensing assistant, and a library kiosk pilot. Public AI runs these today; none of them run on MOCSI hardware yet.",
+  },
+  {
+    name: "Under way",
+    detail:
+      "Planning with Van Buren, the legal structure, and early conversations with buyers and funders.",
+  },
+  {
+    name: "Still open",
+    detail:
+      "The final site agreement, the funding, and signed customer contracts. Nothing has been built yet.",
+  },
+];
+
 const divisions = [
   {
     name: "Bare-metal access",
@@ -37,17 +73,32 @@ export default function Mocsi() {
         community has a real stake, with an explicit public interest focus and
         an open, auditable service stack.
       </p>
+      <div className="mt-3 grid gap-3 sm:grid-cols-3">
+        {pillars.map((p) => (
+          <div key={p.name} className="rounded-card bg-white p-3">
+            <h4 className="pai-section">{p.name}</h4>
+            <p className="pai-body mt-1">{p.detail}</p>
+          </div>
+        ))}
+      </div>
+
+      <h3 className="pai-section mt-4">Where</h3>
+      <p className="pai-body mt-2 max-w-2xl">
+        The permanent home under study is Van Buren, in Aroostook County. A
+        community engagement process there will come before any investment is
+        signed.
+      </p>
 
       <h3 className="pai-section mt-4">Why</h3>
       <p className="pai-body-secondary mt-2 max-w-2xl">
-        Affordable compute for Maine citizens and businesses, so that
+        Community sourced compute for Maine citizens and businesses, so that
         benefits accrue to Mainers instead of distant tech companies.
       </p>
 
       <h3 className="pai-section mt-4">How</h3>
       <p className="pai-body-secondary mt-2 max-w-2xl">
         Right now, data centers are among the least popular things in
-        America. We turn that data center backlash into affordable compute.
+        America. We want to turn that backlash into community sourced compute.
         This has been done before. Maine has a history of{" "}
         <a
           href="https://www.houlton-maine.com/departments/houlton-water-company/"
@@ -154,6 +205,17 @@ export default function Mocsi() {
           ))}
         </tbody>
       </table>
+
+      <h3 className="pai-section mt-4">Where things stand</h3>
+      <dl className="pai-body mt-2 max-w-2xl">
+        {status.map((s) => (
+          <div key={s.name} className="pai-hairline-top py-2 sm:flex">
+            <dt className="w-44 shrink-0 font-semibold">{s.name}</dt>
+            <dd>{s.detail}</dd>
+          </div>
+        ))}
+      </dl>
+
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Button href="/waitlist/">Join the waitlist</Button>
         <Button href="/plan/">See the plan</Button>
