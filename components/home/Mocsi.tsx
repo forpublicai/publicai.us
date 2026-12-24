@@ -33,9 +33,9 @@ export default function Mocsi() {
 
       <h3 className="pai-section mt-4">What</h3>
       <p className="pai-body mt-2 max-w-2xl">
-        MOCSI is a planned community-scale data center in Maine with local
-        ownership, an explicit public interest focus, and an open, auditable
-        service stack.
+        MOCSI is a planned community-scale data center in Maine where the host
+        community has a real stake, with an explicit public interest focus and
+        an open, auditable service stack.
       </p>
 
       <h3 className="pai-section mt-4">Why</h3>

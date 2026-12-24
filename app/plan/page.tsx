@@ -59,7 +59,7 @@ export default function PlanPage() {
             <p className="pai-body mt-2">
               MOCSI is building AI compute that public-interest institutions can
               trust: open-weight models we host ourselves, on hardware we run, in
-              a data center where the host community is a stakeholder. It is a
+              a data center where the host community has a real stake. It is a
               project of Public AI, fiscally sponsored by Metagov.
             </p>
             <p className="pai-body mt-2">
@@ -91,7 +91,7 @@ export default function PlanPage() {
               <li>
                 <strong>Facilities</strong> — electrical service, backup power,
                 and cooling in a renovated Maine building where the host
-                community holds a stake.
+                community has a real stake.
               </li>
             </ol>
             <div className="mt-4">
