@@ -21,24 +21,6 @@ const pillars = [
   },
 ];
 
-const status = [
-  {
-    name: "Live now",
-    detail:
-      "Public AI Chat, the aquaculture licensing assistant, and a library kiosk pilot. Public AI runs these today; none of them run on MOCSI hardware yet.",
-  },
-  {
-    name: "Under way",
-    detail:
-      "Planning with Van Buren, the legal structure, and early conversations with buyers and funders.",
-  },
-  {
-    name: "Still open",
-    detail:
-      "The final site agreement, the funding, and signed customer contracts. Nothing has been built yet.",
-  },
-];
-
 const divisions = [
   {
     name: "Bare-metal access",
@@ -205,16 +187,6 @@ export default function Mocsi() {
           ))}
         </tbody>
       </table>
-
-      <h3 className="pai-section mt-4">Where things stand</h3>
-      <dl className="pai-body mt-2 max-w-2xl">
-        {status.map((s) => (
-          <div key={s.name} className="pai-hairline-top py-2 sm:flex">
-            <dt className="w-44 shrink-0 font-semibold">{s.name}</dt>
-            <dd>{s.detail}</dd>
-          </div>
-        ))}
-      </dl>
 
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Button href="/waitlist/">Join the waitlist</Button>
