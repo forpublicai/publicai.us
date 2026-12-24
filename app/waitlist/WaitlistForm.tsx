@@ -273,7 +273,7 @@ export default function WaitlistForm() {
           </Req>
         </p>
         <p className={helpClass}>
-          Organic means smaller-scale, hydropowered, community-controlled, and
+          Organic means smaller-scale, community-controlled, and
           ethical.
         </p>
         <div>

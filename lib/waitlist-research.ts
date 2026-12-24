@@ -51,7 +51,7 @@ export async function researchWaitlistSignup(
   const domain = emailDomain(input.email);
   const prompt = [
     "You are researching a MOCSI (Maine Open Compute Services Initiative) waitlist signup.",
-    "MOCSI is a community-owned, organic AI compute project in Maine (hydropowered, community-controlled, ethical).",
+    "MOCSI is a community-governed, organic AI compute project in Maine (community-controlled, ethical).",
     "Use web search. Then write a concise briefing for an internal ops email.",
     "",
     "Signup details:",

@@ -4,10 +4,13 @@ import PageSection from "@/components/ds/PageSection";
 export default function Hero() {
   return (
     <PageSection>
-      <h1 className="pai-display max-w-4xl">Public AI for Maine</h1>
+      <h1 className="pai-display max-w-4xl">
+        We&apos;re trying to build community sourced compute in Maine.
+      </h1>
       <p className="pai-ui mt-2 max-w-2xl">
-        Value-added AI services for citizens, municipalities, and small
-        businesses, running on community-governed compute at{" "}
+        A small data center, accountable to the people it affects, that sells
+        compute to fund a free Maine AI, open tools, and AI literacy, with
+        Mainers deciding what it&apos;s for. We call it{" "}
         <Link href="/#mocsi" className="hover:text-brand">
           MOCSI
         </Link>

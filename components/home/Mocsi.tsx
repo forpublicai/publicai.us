@@ -3,6 +3,24 @@ import Button from "@/components/ds/Button";
 import PageSection from "@/components/ds/PageSection";
 import { services } from "@/lib/services";
 
+const pillars = [
+  {
+    name: "Small",
+    detail:
+      "A room in an existing building, on the town's existing power grid. No new campus.",
+  },
+  {
+    name: "Local",
+    detail:
+      "The host community has a real stake, and we plan for local staff to help run it.",
+  },
+  {
+    name: "Useful",
+    detail:
+      "We plan to use server heat to help warm the building, and to turn spare compute into free and subsidized grants for local founders and residents.",
+  },
+];
+
 const divisions = [
   {
     name: "Bare-metal access",
@@ -19,8 +37,7 @@ const divisions = [
   },
   {
     name: "Free access",
-    detail:
-      "For specific local services and public-interest use cases, e.g. suicide hotlines, diagnostic health screening.",
+    detail: "For specific local services and public-interest use cases.",
   },
 ];
 
@@ -34,24 +51,36 @@ export default function Mocsi() {
 
       <h3 className="pai-section mt-4">What</h3>
       <p className="pai-body mt-2 max-w-2xl">
-        MOCSI is a planned community-scale data center (8-16 GPUs, &lt;$1M
-        capex) in Maine with local ownership, an explicit public interest
-        focus, and an open, auditable service stack.
+        MOCSI is a planned community-scale data center in Maine where the host
+        community has a real stake, with an explicit public interest focus and
+        an open, auditable service stack.
+      </p>
+      <div className="mt-3 grid gap-3 sm:grid-cols-3">
+        {pillars.map((p) => (
+          <div key={p.name} className="rounded-card bg-white p-3">
+            <h4 className="pai-section">{p.name}</h4>
+            <p className="pai-body mt-1">{p.detail}</p>
+          </div>
+        ))}
+      </div>
+
+      <h3 className="pai-section mt-4">Where</h3>
+      <p className="pai-body mt-2 max-w-2xl">
+        The permanent home under study is Van Buren, in Aroostook County. A
+        community engagement process there will come before any investment is
+        signed.
       </p>
 
       <h3 className="pai-section mt-4">Why</h3>
       <p className="pai-body-secondary mt-2 max-w-2xl">
-        Affordable compute for Maine citizens and businesses, so that
+        Community sourced compute for Maine citizens and businesses, so that
         benefits accrue to Mainers instead of distant tech companies.
-        Imagine if AI was both 50% cheaper in Maine and 50% better at the
-        stuff that we care about. That&apos;s possible when people own their
-        own compute.
       </p>
 
       <h3 className="pai-section mt-4">How</h3>
       <p className="pai-body-secondary mt-2 max-w-2xl">
         Right now, data centers are among the least popular things in
-        America. We turn that data center backlash into affordable compute.
+        America. We want to turn that backlash into community sourced compute.
         This has been done before. Maine has a history of{" "}
         <a
           href="https://www.houlton-maine.com/departments/houlton-water-company/"
@@ -158,6 +187,7 @@ export default function Mocsi() {
           ))}
         </tbody>
       </table>
+
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Button href="/waitlist/">Join the waitlist</Button>
         <Button href="/plan/">See the plan</Button>
