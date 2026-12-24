@@ -9,6 +9,8 @@ export const metadata: Metadata = {
     "MOCSI's active plan for community-scale AI compute in Maine.",
 };
 
+const COMMUNITY_DECK_URL = "/mocsi/MOCSI-CommunityDeck.pdf";
+
 const toc = [
   { href: "#what", label: "What MOCSI is" },
   { href: "#projects", label: "Three projects" },
@@ -30,14 +32,18 @@ export default function PlanPage() {
           can follow along.
         </p>
         <p className="pai-body mt-2 max-w-2xl">
-          For our decks and financial models, please contact us.
+          Our community deck covers what MOCSI would mean for Maine, what it
+          costs, and how it earns money. For our financial models and other
+          materials, please contact us.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
+          <Button href={COMMUNITY_DECK_URL}>Community deck (PDF)</Button>
           <Button href="mailto:hello@publicai.co">Contact us</Button>
         </div>
         <p className="pai-body mt-4 max-w-2xl text-[var(--pai-gray-500)]">
-          This page has not been reviewed by counsel, and nothing here is an
-          offer to sell or a solicitation of an offer to buy securities.
+          This page and the community deck have not been reviewed by counsel,
+          and nothing here is an offer to sell or a solicitation of an offer to
+          buy securities.
         </p>
         <nav aria-label="On this page" className="mt-6 max-w-2xl">
           <p className="pai-section">On this page</p>
