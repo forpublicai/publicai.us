@@ -33,8 +33,7 @@ export default function PlanPage() {
         </p>
         <p className="pai-body mt-2 max-w-2xl">
           Our community deck covers what MOCSI would mean for Maine, what it
-          costs, and how it earns money. For our financial models and other
-          materials, please contact us.
+          costs, and how it earns money.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <Button href={COMMUNITY_DECK_URL}>Community deck (PDF)</Button>
