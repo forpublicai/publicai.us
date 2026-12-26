@@ -83,25 +83,16 @@ export default function Mocsi() {
         America. We want to turn that backlash into community sourced compute.
         This has been done before. Maine has a history of{" "}
         <a
-          href="https://www.houlton-maine.com/departments/houlton-water-company/"
+          href="https://www.maine.gov/mpuc/regulated-utilities/electricity/trans-and-dist/contact"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-brand"
         >
-          public
-        </a>{" "}
-        and{" "}
+          public and cooperative utilities
+        </a>
+        . We&apos;re inspired by{" "}
         <a
-          href="https://www.emec.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hover:text-brand"
-        >
-          cooperative
-        </a>{" "}
-        infrastructure. We&apos;re inspired by{" "}
-        <a
-          href="https://townofislesboro.com/committees/islesboro-municipal-broadband/"
+          href="https://townofislesboro.com/committees/islesboro-municipal-broadband/#c681"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-brand"
@@ -110,7 +101,7 @@ export default function Mocsi() {
         </a>
         ,{" "}
         <a
-          href="https://www.ecfiber.net/about-us/"
+          href="https://ilsr.org/article/technology-for-community-good/cooperatives-essential-to-bringing-high-quality-fiber-internet-access-to-rural-america/"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-brand"
@@ -133,7 +124,7 @@ export default function Mocsi() {
           rel="noopener noreferrer"
           className="hover:text-brand"
         >
-          Calcompute
+          CalCompute
         </a>
         . And we plan to serve inference in a few ways:
       </p>
