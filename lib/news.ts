@@ -49,7 +49,12 @@ export const news: NewsItem[] = [
         text: "data center moratorium",
         href: "https://www.maine.gov/housedems/news/legislature-sends-bill-establishing-temporary-pause-data-centers-governors-desk",
       },
-      " led by Rep. Melanie Sachs, covering facilities of 20 megawatts or more. Governor Mills vetoed it on April 24, 2026.",
+      " led by Rep. Melanie Sachs, covering facilities of 20 megawatts or more. Governor Mills ",
+      {
+        text: "vetoed it",
+        href: "https://www.maine.gov/governor/mills/news/governor-mills-announces-decision-ld-307-2026-04-24",
+      },
+      " on April 24, 2026.",
     ],
   },
   {

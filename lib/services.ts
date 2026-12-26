@@ -20,7 +20,7 @@ export const services: Service[] = [
     audience: "Maine residents & organizations",
     description:
       "A general-purpose AI chat for research, learning, and everyday questions, subsidized for Maine users.",
-    href: "https://chat.publicai.co",
+    href: "https://publicai.co",
     external: true,
     cta: "Open chat",
   },
@@ -31,7 +31,7 @@ export const services: Service[] = [
     audience: "Public libraries (pilot)",
     description:
       "A shared Public AI workstation for libraries: chat, creative tools, and coding support for patrons in a trusted public space.",
-    href: "https://libraries.publicai.co",
+    href: "https://libraries.publicai.co/#kiosk",
     external: true,
     cta: "Explore program",
   },
